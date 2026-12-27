@@ -4,7 +4,7 @@ Minecraft Java 光影，包含大气、云体积、水面与反射。
 
 A Minecraft Java shader pack with volumetric clouds, water and reflections.
 
-[官网](https://www.thewyj.uk/) · [GitHub](https://github.com/WYJ0904/littoral) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
+[下载](https://download.thewyj.uk/littoral) · [官网](https://thewyj.uk/) · [GitHub](https://github.com/WYJ0904/littoral) · [MIT](LICENSE) · [第三方致谢](THIRD_PARTY_NOTICES.md)
 
 ## 使用与验证
 
