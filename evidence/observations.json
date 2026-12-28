@@ -1,0 +1,4416 @@
+{
+  "A4_mirror": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:08:36.722122700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -308.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:08:56.725792200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.75",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:26.734501100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.75",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_control": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:08:38.766865300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -308.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_close": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:08:40.872866400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.75",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_skinB": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:08:43.175454300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.75",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_skinControl": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:08:45.224206600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.75",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_armor": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:08:54.458459400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.75",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_armorReal": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:28.774084800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.75",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_sneak": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:32.340384700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.75",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_floor": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:37.174213300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "85.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_glassMirror": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:40.249370700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.95",
+      "yaw": "0.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_tintMirror": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:43.309321500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.95",
+      "yaw": "0.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_paneMirror": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:46.374152500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.95",
+      "yaw": "0.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_gold": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:49.429395Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -306.95",
+      "yaw": "0.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_visible": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:55.113753600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -304.5",
+      "yaw": "0.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_occluded": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:09:58.159986900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -304.5",
+      "yaw": "0.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_revealed": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:10:00.207643700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -304.5",
+      "yaw": "0.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_darkMirror": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:10:05.260168100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -304.5",
+      "yaw": "0.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_window3": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:08.790834600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "-0.5, 101.2, -309.5",
+      "yaw": "0.0",
+      "pitch": "-1.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_joint": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:10.839025900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "-6.5, 101.0, -305.5",
+      "yaw": "0.0",
+      "pitch": "-4.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_all": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:14.200667200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 101.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "0.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_panes": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:16.540400200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "-1.5, 102.0, -308.5",
+      "yaw": "-11.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_pane": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:18.606446500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "-2.5, 101.0, -305.5",
+      "yaw": "-21.0",
+      "pitch": "-5.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_layers": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:21.713667500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "-2.5, 101.0, -307.5",
+      "yaw": "-21.0",
+      "pitch": "0.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_noon": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:27.346390700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 115.0, -299.5",
+      "yaw": "-180.0",
+      "pitch": "80.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_shade": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:29.394661800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 102.0, -297.5",
+      "yaw": "-180.0",
+      "pitch": "25.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_morn": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:31.463218500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 114.0, -302.5",
+      "yaw": "-180.0",
+      "pitch": "84.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_eve": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:33.500318400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 114.0, -302.5",
+      "yaw": "-180.0",
+      "pitch": "84.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_bars": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:36.573965Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 102.0, -295.5",
+      "yaw": "-180.0",
+      "pitch": "1.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_empty0": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:41.376272600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_stone0": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:42.814463500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_red0": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:44.250634100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_empty2300": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:45.915538200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_stone2300": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:47.353324900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_red2300": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:48.794741500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_empty4200": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:50.459213900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_stone4200": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:51.897201200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_red4200": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:53.337175700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_empty6000": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:55.001540100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_stone6000": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:56.437332400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_red6000": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:57.879841400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_empty7800": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:10:59.534390500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_stone7800": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:00.980604900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_red7800": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:02.425718600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_empty9700": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:04.077269500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_stone9700": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:05.524643800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_red9700": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:06.965117900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_empty12000": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:08.624921Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_stone12000": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:10.060840200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_red12000": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:11.497002500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path0": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:12.698003400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path1": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:13.884083700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path2": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:15.081458100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path3": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:16.272038200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path4": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:17.468535500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path5": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:18.659075100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path6": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:19.847360100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path7": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:21.042500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path8": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:22.236971800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path9": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:23.429729300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path10": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:24.615301300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path11": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:25.803714300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path12": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:26.988560700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path13": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:28.181839700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_path14": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:29.374812600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.0, 127.38, -304.0",
+      "yaw": "-180.0",
+      "pitch": "90.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_aa": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:37.460088300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "-7.5, 102.0, -310.5",
+      "yaw": "-29.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_pool": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:11:59.234932500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 100.2, -307.5",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_poolSelf": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:12:03.826169800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -310.07",
+      "yaw": "0.0",
+      "pitch": "78.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_pool2": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:12:06.867947800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -310.07",
+      "yaw": "0.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_edgepool": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:12:09.944270400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -309.76",
+      "yaw": "0.0",
+      "pitch": "86.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_rainActor": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:12:42.287067400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 101.0, -304.5",
+      "yaw": "0.0",
+      "pitch": "13.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_rainLow": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:12:46.334286100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 100.3, -303.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_rainMobs": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:12:48.357146900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 100.3, -303.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:13:18.371682500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "0.5, 100.3, -303.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_puddleMobs": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:13:22.136796200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "-2.25, 101.0, -307.75",
+      "yaw": "0.0",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_puddleSelf": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:13:25.221209200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "2.5, 101.0, -305.125",
+      "yaw": "0.0",
+      "pitch": "83.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_puddleSelf2": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:13:28.025442700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1057",
+      "pos": "-2.25, 101.0, -302.0",
+      "yaw": "0.0",
+      "pitch": "82.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_live": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:13:43.637133100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1109",
+      "pos": "7.5, 71.0, -389.5",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_survival": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:13:45.664781500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1109",
+      "pos": "7.5, 71.0, -389.5",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:14:15.675904800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1109",
+      "pos": "7.5, 71.0, -389.5",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_liveWalk": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:14:15.695147300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1109",
+      "pos": "7.5, 71.0, -389.5",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:14:20.712533Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "beach",
+      "chunks": "1109",
+      "pos": "7.5, 57.43495507026025, -370.41210108155167",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_afterWalk": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:14:21.771705100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "beach",
+      "chunks": "1109",
+      "pos": "7.5, 56.77878103549086, -370.02114602347166",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_livePan": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:14:21.810850500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "beach",
+      "chunks": "1109",
+      "pos": "7.5, 56.79353680713051, -370.02114602347166",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:14:41.834177500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "beach",
+      "chunks": "1109",
+      "pos": "7.5, 62.64826783533871, -370.02114602347166",
+      "yaw": "360.38068",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_plains": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:14:49.180622300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1109",
+      "pos": "7.5, 71.0, -389.5",
+      "yaw": "0.0",
+      "pitch": "0.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:14:51.220616300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1109",
+      "pos": "7.5, 71.0, -389.5",
+      "yaw": "0.0",
+      "pitch": "0.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:15:21.224437200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1109",
+      "pos": "7.5, 71.0, -389.5",
+      "yaw": "0.0",
+      "pitch": "0.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_coast": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:15:25.258982100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1109",
+      "pos": "21.5, 74.0, -369.5",
+      "yaw": "-107.0",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_pan": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:15:27.704939100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1109",
+      "pos": "21.5, 74.0, -369.5",
+      "yaw": "-107.0",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:15:57.714946300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1109",
+      "pos": "21.5, 74.0, -369.5",
+      "yaw": "253.09778",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_panend": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:15:57.714946300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1109",
+      "pos": "21.5, 74.0, -369.5",
+      "yaw": "253.09778",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_surface": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:16:01.759232Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1094",
+      "pos": "30.5, 63.3, -350.5",
+      "yaw": "-130.0",
+      "pitch": "5.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_water": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:16:03.789423700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1094",
+      "pos": "30.5, 63.3, -350.5",
+      "yaw": "-130.0",
+      "pitch": "5.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:16:33.793171800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1094",
+      "pos": "30.5, 63.3, -350.5",
+      "yaw": "-130.0",
+      "pitch": "5.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_dive": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:16:37.833381100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1094",
+      "pos": "30.5, 58.0, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_deep": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:16:43.204123Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 51.0, -327.5",
+      "yaw": "33.0",
+      "pitch": "-16.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:16:46.233542200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 51.0, -327.5",
+      "yaw": "33.0",
+      "pitch": "-16.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:17:16.249429700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 51.0, -327.5",
+      "yaw": "33.0",
+      "pitch": "-16.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_rise": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:17:19.289132Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 54.0, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:17:34.300236600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 69.0096195, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_sink": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:17:34.321130600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 69.0096195, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:17:49.340212100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 53.9912564, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_below": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:17:52.394563700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 60.9, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_above": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:17:54.448181800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "30.5, 61.5, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_sunset": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:17:59.526093400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "8.5, 66.0, -365.5",
+      "yaw": "69.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_dusk": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:18:03.575421300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "8.5, 66.0, -365.5",
+      "yaw": "69.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_late": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:18:07.620523500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "8.5, 66.0, -365.5",
+      "yaw": "69.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_night": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:18:13.680801500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "8.5, 66.0, -365.5",
+      "yaw": "69.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_moon": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:18:16.728250Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "8.5, 66.0, -365.5",
+      "yaw": "2.0",
+      "pitch": "-53.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_zenith": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:18:21.780579800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "8.5, 66.0, -365.5",
+      "yaw": "2.0",
+      "pitch": "-53.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:18:23.816289700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "8.5, 66.0, -365.5",
+      "yaw": "2.0",
+      "pitch": "-53.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:18:53.837396800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1075",
+      "pos": "8.5, 66.0, -365.5",
+      "yaw": "2.0",
+      "pitch": "-53.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_forest": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:19:00.893884200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "forest",
+      "chunks": "1179",
+      "pos": "133.5, 71.0, -421.5",
+      "yaw": "-120.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:19:02.925726900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "forest",
+      "chunks": "1179",
+      "pos": "133.5, 71.0, -421.5",
+      "yaw": "-120.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:19:32.934666300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "forest",
+      "chunks": "1179",
+      "pos": "133.5, 71.0, -421.5",
+      "yaw": "-120.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_caveA": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:19:54.012687Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lush_caves",
+      "chunks": "1387",
+      "pos": "358.5, -16.0, -741.5",
+      "yaw": "60.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:19:57.033011600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lush_caves",
+      "chunks": "1387",
+      "pos": "358.5, -16.0, -741.5",
+      "yaw": "60.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:20:27.047225400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lush_caves",
+      "chunks": "1387",
+      "pos": "358.5, -16.0, -741.5",
+      "yaw": "300.09436",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_caveB": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:20:32.083984800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lush_caves",
+      "chunks": "1361",
+      "pos": "334.5, -20.0, -723.5",
+      "yaw": "-120.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:20:35.111991900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lush_caves",
+      "chunks": "1361",
+      "pos": "334.5, -20.0, -723.5",
+      "yaw": "-120.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:21:05.134668200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lush_caves",
+      "chunks": "1361",
+      "pos": "334.5, -20.0, -723.5",
+      "yaw": "-420.20956",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_bounce": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:21:44.819887600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1378",
+      "pos": "0.5, 100.0, -302.5",
+      "yaw": "0.0",
+      "pitch": "2.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_bleed": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:21:46.860839200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1378",
+      "pos": "0.5, 101.0, -301.5",
+      "yaw": "28.0",
+      "pitch": "17.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_glass": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:21:51.369932700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1378",
+      "pos": "7.5, 101.0, -308.5",
+      "yaw": "29.0",
+      "pitch": "2.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_stack": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:21:54.415652800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1378",
+      "pos": "3.5, 101.0, -306.5",
+      "yaw": "0.0",
+      "pitch": "0.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_single": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:21:56.471523300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1378",
+      "pos": "3.5, 101.0, -306.5",
+      "yaw": "0.0",
+      "pitch": "0.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_metal": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:21:59.551571900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1378",
+      "pos": "0.5, 101.0, -300.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_refl": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:22:01.622998900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1378",
+      "pos": "1.5, 101.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "2.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_norefl": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:22:03.681068600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1378",
+      "pos": "1.5, 101.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "2.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_lamps": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:22:07.743676600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1353",
+      "pos": "-10.5, -43.0, -295.5",
+      "yaw": "0.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_lava": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:22:10.788959500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1353",
+      "pos": "10.5, -43.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "13.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:22:14.331414300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1353",
+      "pos": "10.5, -43.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "13.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:22:44.334555200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1353",
+      "pos": "10.5, -43.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "13.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_dark": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:22:46.371287Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_right": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:22:48.417083400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_pair": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:22:50.454823Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_hud": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:22:53.525817200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_hands": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:22:56.545754800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:23:26.551960400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_sword": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:23:29.604434200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_left": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:23:31.667959300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_block0": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:23:38.766325400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-11.85, -43.0, -302.95",
+      "yaw": "22.0",
+      "pitch": "36.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_block": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:23:40.803530200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-11.85, -43.0, -302.95",
+      "yaw": "22.0",
+      "pitch": "36.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_edge": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:23:42.848640700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-12.16, -43.0, -302.6",
+      "yaw": "8.0",
+      "pitch": "35.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_edge0": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:23:44.888427800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-12.16, -43.0, -302.6",
+      "yaw": "8.0",
+      "pitch": "35.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_patio": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:23:49.981213100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-1.5, 101.1, -312.5",
+      "yaw": "5.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_drizzle": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:23:58.018765200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-1.5, 101.1, -312.5",
+      "yaw": "5.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_pools": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:24:22.051051200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-1.5, 101.1, -312.5",
+      "yaw": "5.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_rain": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:24:25.572261400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-1.5, 101.1, -312.5",
+      "yaw": "5.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:24:55.574101500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-1.5, 101.1, -312.5",
+      "yaw": "5.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_eaves": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:24:58.598658800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-4.5, 101.1, -313.5",
+      "yaw": "0.0",
+      "pitch": "25.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_cover": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:25:01.656361600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1344",
+      "pos": "-10.5, 101.1, -313.5",
+      "yaw": "-6.0",
+      "pitch": "17.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_desert": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:25:18.760638200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "desert",
+      "chunks": "1345",
+      "pos": "478.5, 92.0, -366.5",
+      "yaw": "0.0",
+      "pitch": "17.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_river": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:25:26.889325900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "river",
+      "chunks": "1259",
+      "pos": "510.5, 103.0, -399.5",
+      "yaw": "0.0",
+      "pitch": "17.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_wetagain": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:25:37.963058700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1347",
+      "pos": "-1.5, 101.1, -312.5",
+      "yaw": "5.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_post": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:25:46.010340900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1347",
+      "pos": "-1.5, 101.1, -312.5",
+      "yaw": "5.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_dry": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:26:25.047205700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1347",
+      "pos": "-1.5, 101.1, -312.5",
+      "yaw": "5.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_basalt": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:27:07.355511600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "basalt_deltas",
+      "chunks": "1057",
+      "pos": "168.5, 43.0, 444.5",
+      "yaw": "-120.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:27:09.656360800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "basalt_deltas",
+      "chunks": "1057",
+      "pos": "168.5, 43.0, 444.5",
+      "yaw": "-120.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:27:39.668016800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "basalt_deltas",
+      "chunks": "1057",
+      "pos": "168.5, 43.0, 444.5",
+      "yaw": "-120.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_basalt2": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:27:45.690312800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "basalt_deltas",
+      "chunks": "1101",
+      "pos": "84.5, 50.0, 414.5",
+      "yaw": "120.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_warped": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:28:03.728649300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "warped_forest",
+      "chunks": "1398",
+      "pos": "236.5, 43.0, -347.5",
+      "yaw": "120.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:28:05.745244200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "warped_forest",
+      "chunks": "1398",
+      "pos": "236.5, 43.0, -347.5",
+      "yaw": "120.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:28:35.758861800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "warped_forest",
+      "chunks": "1398",
+      "pos": "236.5, 43.0, -347.5",
+      "yaw": "120.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_wastes": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:28:45.776456300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "nether_wastes",
+      "chunks": "1292",
+      "pos": "248.5, 50.0, -215.5",
+      "yaw": "-180.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:28:48.793738600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "nether_wastes",
+      "chunks": "1292",
+      "pos": "248.5, 50.0, -215.5",
+      "yaw": "-180.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:29:18.797066600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "nether_wastes",
+      "chunks": "1292",
+      "pos": "248.5, 50.0, -215.5",
+      "yaw": "-180.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_soul2": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:29:35.810847600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "soul_sand_valley",
+      "chunks": "1383",
+      "pos": "94.5, 78.0, 118.5",
+      "yaw": "-60.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:29:38.831921400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "soul_sand_valley",
+      "chunks": "1383",
+      "pos": "94.5, 78.0, 118.5",
+      "yaw": "-60.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:30:08.838483400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "soul_sand_valley",
+      "chunks": "1383",
+      "pos": "94.5, 78.0, 118.5",
+      "yaw": "-60.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_soul": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:30:16.850791300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "soul_sand_valley",
+      "chunks": "1296",
+      "pos": "-25.5, 43.0, 64.5",
+      "yaw": "-180.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_crimson": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:30:26.889174Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "crimson_forest",
+      "chunks": "1224",
+      "pos": "-73.5, 50.0, 16.5",
+      "yaw": "120.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:30:28.905365500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "crimson_forest",
+      "chunks": "1224",
+      "pos": "-73.5, 50.0, 16.5",
+      "yaw": "120.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:30:58.909788300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "crimson_forest",
+      "chunks": "1224",
+      "pos": "-73.5, 50.0, 16.5",
+      "yaw": "120.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_crim2": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:31:03.926428300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_nether",
+      "biome": "crimson_forest",
+      "chunks": "1199",
+      "pos": "-25.5, 50.0, -19.5",
+      "yaw": "0.0",
+      "pitch": "7.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_crystal": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:31:34.977681100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "17.5, 84.0, 22.5",
+      "yaw": "-180.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:31:38.155078900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "17.5, 84.0, 22.5",
+      "yaw": "-180.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:32:08.159251400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "17.5, 84.0, 22.5",
+      "yaw": "-180.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_end": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:32:18.187211500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "44.5, 82.0, 36.5",
+      "yaw": "132.0",
+      "pitch": "16.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:32:21.196622600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "44.5, 82.0, 36.5",
+      "yaw": "132.0",
+      "pitch": "16.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:32:51.199302500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "44.5, 82.0, 36.5",
+      "yaw": "132.0",
+      "pitch": "16.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_gate": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:32:55.206097400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "0.5, 72.0, 14.5",
+      "yaw": "-180.0",
+      "pitch": "23.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_void": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:32:58.221473700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "0.5, 70.0, 0.5",
+      "yaw": "0.0",
+      "pitch": "-25.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_rim": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:33:01.234169Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "the_end",
+      "biome": "the_end",
+      "chunks": "1057",
+      "pos": "0.5, 78.0, -24.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_portal": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:33:25.596887500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1099",
+      "pos": "-5.5, 101.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_endportal": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:33:28.643335Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1099",
+      "pos": "4.5, 102.0, -304.5",
+      "yaw": "0.0",
+      "pitch": "31.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_gateway": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:33:31.692669400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1084",
+      "pos": "10.5, 101.0, -303.5",
+      "yaw": "0.0",
+      "pitch": "3.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_beacon": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:33:34.750458200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1084",
+      "pos": "14.5, 102.0, -308.5",
+      "yaw": "-16.0",
+      "pitch": "-12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_village": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:33:52.855350900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1396",
+      "pos": "-845.5, 89.0, -857.5",
+      "yaw": "140.0",
+      "pitch": "16.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_walk": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:33:55.877992300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "plains",
+      "chunks": "1396",
+      "pos": "-845.5, 89.0, -857.5",
+      "yaw": "140.0",
+      "pitch": "16.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:34:25.881406300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "river",
+      "chunks": "1274",
+      "pos": "-881.50263136, 89.0, -896.50285064",
+      "yaw": "224.00613",
+      "pitch": "16.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_mountain": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:34:47.903467600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "meadow",
+      "chunks": "1455",
+      "pos": "2248.5, 148.0, -2013.5",
+      "yaw": "-75.0",
+      "pitch": "4.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:34:50.934439600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "meadow",
+      "chunks": "1455",
+      "pos": "2248.5, 148.0, -2013.5",
+      "yaw": "-75.0",
+      "pitch": "4.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:35:20.939731600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "meadow",
+      "chunks": "1455",
+      "pos": "2248.5, 148.0, -2013.5",
+      "yaw": "-75.0",
+      "pitch": "4.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_cloud": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:35:24.964581300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "jagged_peaks",
+      "chunks": "1384",
+      "pos": "2304.5, 156.0, -1999.5",
+      "yaw": "90.0",
+      "pitch": "-20.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:35:44.975474600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "jagged_peaks",
+      "chunks": "1384",
+      "pos": "2304.5, 256.050209, -1999.5",
+      "yaw": "190.0502",
+      "pitch": "-20.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:35:44.977496100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "jagged_peaks",
+      "chunks": "1384",
+      "pos": "2304.5, 256.050209, -1999.5",
+      "yaw": "190.0502",
+      "pitch": "-20.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_jungle": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:36:05.011806600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "river",
+      "chunks": "1446",
+      "pos": "-111.5, 98.0, -477.5",
+      "yaw": "120.0",
+      "pitch": "13.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_rainforest": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:36:26.056620500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "river",
+      "chunks": "1446",
+      "pos": "-111.5, 98.0, -477.5",
+      "yaw": "120.0",
+      "pitch": "13.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:36:29.090427200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "river",
+      "chunks": "1446",
+      "pos": "-111.5, 98.0, -477.5",
+      "yaw": "120.0",
+      "pitch": "13.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:36:59.091723Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "river",
+      "chunks": "1446",
+      "pos": "-111.5, 98.0, -477.5",
+      "yaw": "390.00058",
+      "pitch": "13.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_roof": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:37:25.389452300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1298",
+      "pos": "0.5, 105.0, -315.5",
+      "yaw": "0.0",
+      "pitch": "20.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_window": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:37:28.450858200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1298",
+      "pos": "0.5, 101.0, -311.5",
+      "yaw": "0.0",
+      "pitch": "9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_tile": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:37:31.506201900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1298",
+      "pos": "0.5, 101.0, -305.5",
+      "yaw": "0.0",
+      "pitch": "44.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_clear": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:37:34.550391700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1298",
+      "pos": "0.5, 101.0, -305.5",
+      "yaw": "0.0",
+      "pitch": "44.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_lower": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:37:41.705119600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1288",
+      "pos": "-10.5, -43.0, -305.5",
+      "yaw": "0.0",
+      "pitch": "27.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_upper": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:37:45.739116300Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1288",
+      "pos": "-10.5, -43.0, -305.5",
+      "yaw": "0.0",
+      "pitch": "27.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_full": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:37:48.782605100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1288",
+      "pos": "-10.5, -43.0, -305.5",
+      "yaw": "0.0",
+      "pitch": "27.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_tankempty": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:37:58.027323100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1288",
+      "pos": "0.5, 101.0, -311.5",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_tank": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:38:04.074433500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1288",
+      "pos": "0.5, 101.0, -311.5",
+      "yaw": "0.0",
+      "pitch": "6.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_tankside": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:38:07.119031700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1288",
+      "pos": "3.5, 105.3, -311.5",
+      "yaw": "23.0",
+      "pitch": "23.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_litmetal": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:38:15.429774700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1288",
+      "pos": "0.5, 101.0, -311.5",
+      "yaw": "0.0",
+      "pitch": "14.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_specular": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:38:18.541332Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1288",
+      "pos": "0.5, 101.0, -308.5",
+      "yaw": "5.0",
+      "pitch": "52.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_travelStart": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:38:34.720423700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1289",
+      "pos": "-51.5, 105.0, -369.5",
+      "yaw": "-90.0",
+      "pitch": "15.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_travel": {
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:38:37.755194Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1289",
+      "pos": "-51.5, 105.0, -369.5",
+      "yaw": "-90.0",
+      "pitch": "15.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:39:52.759878400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "desert",
+      "chunks": "1141",
+      "pos": "698.523834, 105.0, -369.5",
+      "yaw": "-90.0",
+      "pitch": "15.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_travelEnd": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:39:52.778311Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "desert",
+      "chunks": "1141",
+      "pos": "698.523834, 105.0, -369.5",
+      "yaw": "-90.0",
+      "pitch": "15.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_normal": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:06.939768400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1227",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_nightvision": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:09.980259500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1227",
+      "pos": "-9.5, -43.0, -307.5",
+      "yaw": "0.0",
+      "pitch": "12.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_clearvision": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:13.034043400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1207",
+      "pos": "-9.5, -43.0, -295.5",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_blind": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:16.078671500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1207",
+      "pos": "-9.5, -43.0, -295.5",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_darkness": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:20.124871200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1207",
+      "pos": "-9.5, -43.0, -295.5",
+      "yaw": "0.0",
+      "pitch": "10.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_mainR": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:30.342907100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1207",
+      "pos": "-11.85, -43.0, -302.95",
+      "yaw": "22.0",
+      "pitch": "36.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_mainL": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:34.382451500Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1207",
+      "pos": "-11.85, -43.0, -302.95",
+      "yaw": "22.0",
+      "pitch": "36.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_doubleL": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:37.450530Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1207",
+      "pos": "-11.85, -43.0, -302.95",
+      "yaw": "22.0",
+      "pitch": "36.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_doubleR": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:40.485931200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1207",
+      "pos": "-11.85, -43.0, -302.95",
+      "yaw": "22.0",
+      "pitch": "36.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_weapon": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:43.545177Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1207",
+      "pos": "-11.85, -43.0, -302.95",
+      "yaw": "22.0",
+      "pitch": "36.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_snow": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "CREATIVE",
+      "utc": "2026-12-25T06:40:51.788782100Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1203",
+      "pos": "5.5, 100.0, -306.5",
+      "yaw": "0.0",
+      "pitch": "4.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_belowCloud": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:41:07.874675200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "jagged_peaks",
+      "chunks": "1480",
+      "pos": "2304.5, 158.0, -1999.5",
+      "yaw": "90.0",
+      "pitch": "-23.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_withinCloud": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:41:11.928147Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "jagged_peaks",
+      "chunks": "1480",
+      "pos": "2304.5, 191.0, -1999.5",
+      "yaw": "98.0",
+      "pitch": "22.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_aboveCloud": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:41:15.004127600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "jagged_peaks",
+      "chunks": "1480",
+      "pos": "2304.5, 258.0, -1999.5",
+      "yaw": "98.0",
+      "pitch": "46.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_reefTop": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:41:38.110178700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "warm_ocean",
+      "chunks": "1521",
+      "pos": "746.5, 65.0, -387.5",
+      "yaw": "-39.0",
+      "pitch": "46.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:41:41.149825200Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "warm_ocean",
+      "chunks": "1521",
+      "pos": "746.5, 65.0, -387.5",
+      "yaw": "-39.0",
+      "pitch": "46.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:42:11.171249800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "warm_ocean",
+      "chunks": "1521",
+      "pos": "746.5, 65.0, -387.5",
+      "yaw": "-39.0",
+      "pitch": "46.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_reefarea": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:42:15.201415700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "warm_ocean",
+      "chunks": "1468",
+      "pos": "754.5, 76.0, -379.5",
+      "yaw": "-90.0",
+      "pitch": "29.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_reef": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:42:20.261068Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "warm_ocean",
+      "chunks": "1432",
+      "pos": "781.5, 58.0, -386.5",
+      "yaw": "84.0",
+      "pitch": "21.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "begin": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:42:23.293746Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "warm_ocean",
+      "chunks": "1432",
+      "pos": "781.5, 58.0, -386.5",
+      "yaw": "84.0",
+      "pitch": "21.0",
+      "cap": "260",
+      "iris": "true"
+    },
+    "measured": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:42:53.297294600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "warm_ocean",
+      "chunks": "1432",
+      "pos": "781.5, 58.0, -386.5",
+      "yaw": "84.0",
+      "pitch": "21.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_underlip": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:43:08.346068800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1510",
+      "pos": "30.5, 61.13, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_lip": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:43:10.397315Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1510",
+      "pos": "30.5, 61.3, -350.5",
+      "yaw": "-114.0",
+      "pitch": "-9.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_mobEmpty": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:43:24.697585800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1430",
+      "pos": "0.5, 101.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "1.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_movingPig": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:43:26.612332900Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1430",
+      "pos": "0.5, 101.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "1.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_living": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:43:28.666510800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1430",
+      "pos": "0.5, 101.0, -309.5",
+      "yaw": "0.0",
+      "pitch": "1.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_low": {
+    "capture": {
+      "profile": "LOW (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:44:17.008168700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1398",
+      "pos": "21.5, 74.0, -369.5",
+      "yaw": "-107.0",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_mid": {
+    "capture": {
+      "profile": "MEDIUM (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:44:34.643665400Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1398",
+      "pos": "21.5, 74.0, -369.5",
+      "yaw": "-107.0",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_high": {
+    "capture": {
+      "profile": "HIGH (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:44:52.256170600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1398",
+      "pos": "21.5, 74.0, -369.5",
+      "yaw": "-107.0",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_noaa": {
+    "capture": {
+      "profile": "ULTRA (+2 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SPECTATOR",
+      "utc": "2026-12-25T06:45:09.660566700Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1398",
+      "pos": "21.5, 74.0, -369.5",
+      "yaw": "-107.0",
+      "pitch": "11.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_noactors": {
+    "capture": {
+      "profile": "ULTRA (+1 option changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:45:32.932979600Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1398",
+      "pos": "0.5, 101.0, -308.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  },
+  "A4_restored": {
+    "capture": {
+      "profile": "ULTRA (+0 options changed by user)",
+      "pack": "Littoral-4.0.zip",
+      "mode": "SURVIVAL",
+      "utc": "2026-12-25T06:45:44.222147800Z",
+      "size": "1920x1080",
+      "rd": "16",
+      "dim": "overworld",
+      "biome": "lukewarm_ocean",
+      "chunks": "1398",
+      "pos": "0.5, 101.0, -308.5",
+      "yaw": "0.0",
+      "pitch": "8.0",
+      "cap": "260",
+      "iris": "true"
+    }
+  }
+}
